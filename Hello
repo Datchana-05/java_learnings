@@ -1,0 +1,16 @@
+import java.util.*;
+import java.io.*;
+public class Calculator{
+	public int add(){
+	System.out.println(x:"in add");
+	return 0;
+	}
+}
+public class Hello{
+	public static void main(String args[]){
+		int n1=4;
+		int n2=5;
+		Caluclator calc=new Calculator();
+		calc.add();
+	}
+}
